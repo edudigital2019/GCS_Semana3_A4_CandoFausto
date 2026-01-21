@@ -14,3 +14,5 @@ REQ-006 (RNF - Seguridad/Trazabilidad): El repositorio no debe incluir credencia
 
 REQ-007 (RNF - Auditoría): El sistema debe registrar en un archivo de log la fecha y usuario que ejecuta el proceso de predicción (modo demo), para permitir auditoría.
 
+REQ-008 (RNF - Rendimiento): El sistema debe responder en ≤ 2 segundos en el 95% de las búsquedas frecuentes en todas las peticiones de consulta.
+
