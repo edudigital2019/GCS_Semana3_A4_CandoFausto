@@ -16,3 +16,27 @@ REQ-007 (RNF - Auditoría): El sistema debe registrar en un archivo de log la fe
 
 REQ-008 (RNF - Rendimiento): El sistema debe responder en ≤ 2 segundos en el 95% de las búsquedas frecuentes en todas las peticiones de consulta.
 
+
+
+\## REQ-009 – Lote obligatorio en productos perecibles
+
+Cuando un producto sea marcado como perecible, el sistema debe exigir
+
+el ingreso del campo Lote.
+
+
+
+\## REQ-010 – Fecha de caducidad obligatoria en productos perecibles
+
+Para productos perecibles, el campo Fecha de Caducidad es obligatorio
+
+y no puede ser anterior a la fecha actual.
+
+
+
+\## REQ-011 – Inclusión en reportes y exportación
+
+Los campos Lote y Fecha de Caducidad deben incluirse en todos los
+
+reportes y exportaciones de productos perecibles.
+
